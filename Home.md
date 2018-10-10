@@ -4,6 +4,7 @@ Welcome to the image_analysis wiki!
 
 Learn more about the scripts in this repo:
 - [install_plaso.sh](https://github.com/Lyro1/image_analysis/wiki/install_plaso.sh)
+- [analyse_image.sh](https://github.com/Lyro1/image_analysis/wiki/analyse_image.sh)
 - [match_hash.sh](https://github.com/Lyro1/image_analysis/wiki/match_hash.sh)
 
 Other scripts will be documented.
