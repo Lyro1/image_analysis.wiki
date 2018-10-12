@@ -16,6 +16,8 @@ To analyse your image, just call the script like so:
 
 It will start by verifying your Plaso installation, then performing a `log2timeline.py` call, which will create a *.plaso* file in the `outputs` folder, and a `psort.py` call to generate a *.log* file in the `outputs` folder. The files are following this name convention:
 
+Note that your image **must have read rights for all users**. 
+
 ```
 <your_image_name>-<date>-result.plaso
 <your_image_name>-<date>-result.log
